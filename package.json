@@ -1,0 +1,25 @@
+{
+  "name": "fornecedorcrud",
+  "version": "1.0.0",
+  "description": "Crud de cadastro de fornecedor.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/souzauser/fornecedorcrud.git"
+  },
+  "keywords": [],
+  "author": "Helivelton de Souza Goncalves",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/souzauser/fornecedorcrud/issues"
+  },
+  "homepage": "https://github.com/souzauser/fornecedorcrud#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "sqlite3": "^6.0.1"
+  }
+}
